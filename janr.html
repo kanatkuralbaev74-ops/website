@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./janr.css">
+</head>
+<body>
+     <header class="header__block">
+       <div class="header__title">GameDex</div>
+            <nav class="header__box">
+               <a class="header__item" href="#">Игры</a>
+               <a class="header__item" href="#">Жанры</a>
+               <a class="header__item" href="#">Платформы</a>
+               <a class="header__item" href="#">Подборки</a>
+            </nav>
+            <button class="header__btn">Войти</button>
+    </header>
+    <main class="genres">
+      <h1 class="genres__title">Жанры</h1>
+      <p class="genres__text">Выберите жанр и посмотрите лучшие игры в нём.</p>
+
+      <div class="genres__toolbar">
+        <label for="g" class="visually-hidden">Поиск по жанрам</label>
+        <input id="g" class="genres__search" placeholder="Найти жанр">
+        <button class="genres__sort">Сортировка: по популярности</button>
+      </div>
+
+      <div class="genres__grid">
+        <a class="genre-card" href="#">
+          <span class="genre-card__name">Экшен</span>
+          <span class="genre-card__count">[N] игр</span>
+        </a>
+        <a class="genre-card genre-card--left" href="#">
+          <span class="genre-card__name">RPG</span>
+          <span class="genre-card__count">[N] игр</span>
+        </a>
+      </div>
+
+      <h2 class="genres__subtitle">Поджанры</h2>
+      <div class="genres__tags">
+       <button class="tag">Шутер</button>
+       <button class="tag">Платформер</button>
+       <button class="tag">Roguelike</button>
+       <button class="tag">Файтинг</button>
+       <button class="tag">Выживание</button>
+      </div>
+    </main>
+</body>
+</html>

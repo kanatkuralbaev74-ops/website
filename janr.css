@@ -1,0 +1,182 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+  max-width: 1200px;
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;    
+}
+.header__block{
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  flex-wrap: wrap;
+  padding: 20px 48px;
+  border-bottom: 1px solid #262A33;
+  background: #0F1115;
+}
+.header__title{
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 700;
+  font-size: 24px;
+  color: #7C5CFF;
+}
+.header__box{
+  display: flex;
+  gap: 24px;
+  flex: 1;
+  flex-wrap: wrap;
+}
+.header__item{
+  color: #A3A9B5;
+  text-decoration: none;
+}
+.header__btn{
+  min-height: 44px;
+  padding: 0 20px;
+  border: 1px solid #3A3F4B;
+  border-radius: 10px;
+  background: transparent;
+  color: #F2F3F5;
+  font-size: 15px;
+  cursor: pointer;
+}
+.genres {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 56px 48px 64px;
+  box-sizing: border-box;
+  background: #0F1115;
+  color: #F2F3F5;
+  font-family: 'Inter', sans-serif;
+}
+
+.genres__title {
+  margin: 0 0 12px;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 44px;
+}
+
+.genres__text {
+  margin: 0 0 28px;
+  font-size: 18px;
+  color: #A3A9B5;
+}
+
+.genres__toolbar {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 36px;
+}
+
+.genres__search {
+  flex: 1;
+  min-width: 240px;
+  max-width: 420px;
+  min-height: 48px;
+  padding: 0 18px;
+  border: 1px solid #3A3F4B;
+  border-radius: 12px;
+  background: #181B22;
+  color: #F2F3F5;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+.genres__sort {
+  min-height: 48px;
+  padding: 0 20px;
+  border: 1px solid #3A3F4B;
+  border-radius: 12px;
+  background: #181B22;
+  color: #F2F3F5;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.genres__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.genres__subtitle {
+  margin: 48px 0 16px;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 24px;
+}
+
+.genres__tags {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+/* genre-card */
+.genre-card {
+  position: relative;
+  display: block;
+  height: 150px;
+  padding: 20px;
+  border-radius: 14px;
+  overflow: hidden;
+  background: var(--bg);
+  color: #fff;
+  text-decoration: none;
+  box-sizing: border-box;
+  transition: transform .2s;
+}
+
+.genre-card:hover {
+  transform: translateY(-4px);
+}
+
+.genre-card::before {            /* декоративный круг */
+  content: '';
+  position: absolute;
+  right: -30px;
+  top: -40px;
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  background: var(--shape);
+}
+
+.genre-card--left::before {      /* модификатор: круг слева снизу */
+  right: auto;
+  top: auto;
+  left: -30px;
+  bottom: -40px;
+}
+
+.genre-card__name {
+  position: relative;
+  display: block;
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 700;
+  font-size: 22px;
+}
+
+.genre-card__count {
+  position: relative;
+  display: block;
+  margin-top: 6px;
+  font-size: 14px;
+  color: #E3E5EB;
+}
+
+/* tag */
+.tag {
+  min-height: 44px;
+  padding: 0 18px;
+  border: 1px solid #3A3F4B;
+  border-radius: 22px;
+  background: #181B22;
+  color: #F2F3F5;
+  font-size: 14px;
+  cursor: pointer;
+}
